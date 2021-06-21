@@ -23,7 +23,7 @@ Files/scripts:
 * `utils.js` will perform fetch requests to the movie apis
 
 ## Timeline 
-**Day 1**: Get up and running, and ideally into the APIs i'll be working with. 
-**Day 2**: Work through the fetches and data processing necessary to represent the data. 
-**Day 3**: Visualize! Get familiar with D3 and begin implementing the DOM. 
-**Day 4**: More visualization, and style the elements. 
+**Day 1**: Get up and running, and ideally into the APIs i'll be working with.   
+**Day 2**: Work through the fetches and data processing necessary to represent the data.   
+**Day 3**: Visualize! Get familiar with D3 and begin implementing the DOM.   
+**Day 4**: More visualization, and style the elements.   
