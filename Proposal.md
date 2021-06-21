@@ -7,5 +7,23 @@ With the Call Sheet visualizer, users will be able to:
 * [ ] Search for any director on imdb
 * [ ] Be presented with the director's overall tendency to work with the same cast/crew- this will be assigned a name I have yet to come up with
 * [ ] Be able to click on a particular movie and see what percentage of the cast/crew from that movie appear elsewhere in the director's filmography
+Will also include: 
+* [ ] an about modal
+* [ ] a readme
 
+## Architecture and Technologies
+Will be using the following: 
+* `javascript` for everything
+* `d3` for visualizing data 
+* `tmdb API` and `omdb API` to fetch the required movie data
+* `underscore` for utility-type function assistance 
+Files/scripts: 
+* `index.js` will serve as the entrypoint
+* `vis.js` will work with the d3 to visualize data
+* `utils.js` will perform fetch requests to the movie apis
 
+## Timeline 
+**Day 1**: Get up and running, and ideally into the APIs i'll be working with. 
+**Day 2**: Work through the fetches and data processing necessary to represent the data. 
+**Day 3**: Visualize! Get familiar with D3 and begin implementing the DOM. 
+**Day 4**: More visualization, and style the elements. 
